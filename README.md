@@ -1,5 +1,7 @@
 # Forgot Your Password Again: The One-Line Excuse
 
-> Past me changed it at 2 a.m. to something 'unhackable' and left no note, so apparently I live with a very smug stranger.
+One-line entry for the make.fun competition `u-jackxyz72-forgot-your-password-again-the-one-line-99715355`.
 
-Run `python3 main.py`; it writes the line to `/output/entry.txt`.
+Run `python3 main.py`; it writes the entry line to `/output/entry.txt`.
+
+> It's on a sticky note in the notebook I bought to stop using sticky notes — at home, in a drawer, being very secure.
